@@ -1,6 +1,9 @@
 # 🔍 Repository for "How Low Can You Go? The Data-Light SE Challenge"
 
 ---
+## 📄 Paper
+
+[📥 Read the paper (arXiv)](https://arxiv.org/pdf/2512.13524)
 
 ## 📄 Summary
 
