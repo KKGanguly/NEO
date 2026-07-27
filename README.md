@@ -77,7 +77,7 @@ python3 optim_performance_comp.py
 
 ```bash
 cd experiments/
-python3 performance.py
+python3 performance_box.py
 ```
 
 ---
